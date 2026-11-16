@@ -1,8 +1,8 @@
 {
-  "symbol": "AMZN",
-  "name": "Amazon.com, Inc.",
+  "symbol": "TSLA",
+  "name": "Tesla, Inc.",
   "asset_type": "stock",
-  "price_at_pick": 259.29998779296875,
-  "week_picked": "2026-11-09",
-  "score": 88
+  "price_at_pick": 390.2200012207031,
+  "week_picked": "2026-11-16",
+  "score": 86
 }
