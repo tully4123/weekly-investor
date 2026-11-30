@@ -1,8 +1,8 @@
 {
-  "symbol": "NG=F",
-  "name": "Natural Gas",
-  "asset_type": "commodity",
-  "price_at_pick": 3.619999885559082,
-  "week_picked": "2026-11-23",
-  "score": 77
+  "symbol": "TSLA",
+  "name": "Tesla, Inc.",
+  "asset_type": "stock",
+  "price_at_pick": 400.0,
+  "week_picked": "2026-11-30",
+  "score": 82
 }
